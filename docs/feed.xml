@@ -5,7 +5,7 @@
     <link>https://espolada.com/news/</link>
     <description>エスポラーダ北海道 公式サイトの最新ニュース</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:44:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:37:12 +0000</lastBuildDate>
     <atom:link rel="self" type="application/rss+xml"/>
     <item>
       <title>【トップチーム】メットライフ生命Ｆリーグ2026-27レギュラーシーズン日程決定！</title>
@@ -46,6 +46,14 @@
       <pubDate>Wed, 25 Mar 2026 00:00:00 +0900</pubDate>
       <category>お知らせ</category>
       <description>【エスポラーダ北海道】山田優介選手復帰のお知らせ！</description>
+    </item>
+    <item>
+      <title>メットライフ生命Ｆリーグ2026-27 ディビジョン1 第21節（長野戦）試合結果！</title>
+      <link>https://espolada.com/news/%e3%83%a1%e3%83%83%e3%83%88%e3%83%a9%e3%82%a4%e3%83%95%e7%94%9f%e5%91%bd%ef%bd%86%e3%83%aa%e3%83%bc%e3%82%b02026-27-%e3%83%87%e3%82%a3%e3%83%93%e3%82%b8%e3%83%a7%e3%83%b31-%e7%ac%ac21%e7%af%80/</link>
+      <guid>https://espolada.com/news/%e3%83%a1%e3%83%83%e3%83%88%e3%83%a9%e3%82%a4%e3%83%95%e7%94%9f%e5%91%bd%ef%bd%86%e3%83%aa%e3%83%bc%e3%82%b02026-27-%e3%83%87%e3%82%a3%e3%83%93%e3%82%b8%e3%83%a7%e3%83%b31-%e7%ac%ac21%e7%af%80/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+      <category>試合</category>
+      <description>メットライフ生命Ｆリーグ2026-27 ディビジョン1 第21節（長野戦）試合結果！</description>
     </item>
     <item>
       <title>【U17】第38回全道U-17フットサル選手権大会札幌地区予選兼JFA第14回全日本U-18フットサル選手権大会札幌地区予選　試合結果！</title>
@@ -197,14 +205,6 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0900</pubDate>
       <category>お知らせ</category>
       <description>ホームゲーム 観戦チケット発売のお知らせ！</description>
-    </item>
-    <item>
-      <title>メットライフ生命Ｆリーグ2026-27 ディビジョン1 第19節（町田戦）のお知らせ！</title>
-      <link>https://espolada.com/news/%e3%83%a1%e3%83%83%e3%83%88%e3%83%a9%e3%82%a4%e3%83%95%e7%94%9f%e5%91%bd%ef%bd%86%e3%83%aa%e3%83%bc%e3%82%b02026-27-%e3%83%87%e3%82%a3%e3%83%93%e3%82%b8%e3%83%a7%e3%83%b31-%e7%ac%ac19%e7%af%80/</link>
-      <guid>https://espolada.com/news/%e3%83%a1%e3%83%83%e3%83%88%e3%83%a9%e3%82%a4%e3%83%95%e7%94%9f%e5%91%bd%ef%bd%86%e3%83%aa%e3%83%bc%e3%82%b02026-27-%e3%83%87%e3%82%a3%e3%83%93%e3%82%b8%e3%83%a7%e3%83%b31-%e7%ac%ac19%e7%af%80/</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0900</pubDate>
-      <category>試合</category>
-      <description>メットライフ生命Ｆリーグ2026-27 ディビジョン1 第19節（町田戦）のお知らせ！</description>
     </item>
   </channel>
 </rss>
